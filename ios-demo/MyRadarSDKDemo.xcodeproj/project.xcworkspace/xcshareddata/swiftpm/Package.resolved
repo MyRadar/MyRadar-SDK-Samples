@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/MyRadar/MyRadar-iOS-SDK-SPM",
       "state" : {
-        "revision" : "84a2b2ac507f18dc3403bb3335fe0a847e6664cf",
-        "version" : "2.4.1"
+        "revision" : "6373b9d1a838b0c93cb5a74a06eecb7633f57e11",
+        "version" : "2.5.0"
       }
     }
   ],
