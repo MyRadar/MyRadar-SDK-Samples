@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>MyRadar Forecast</title>
+    <link rel="icon" type="image/svg+xml" href="/src/assets/myradar-icon.svg" />
+  </head>
+  <body>
+    <div class="accent-bar" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-logo" src="/src/assets/myradar-logo.svg" alt="MyRadar" width="144" height="32" />
+        <div class="brand-sub">Forecast</div>
+      </div>
+      <nav id="places" class="places" aria-label="Places"></nav>
+      <div class="settings">
+        <div class="toggle" role="group" aria-label="Units">
+          <button data-units="us">°F</button><button data-units="metric">°C</button>
+        </div>
+        <div class="toggle" role="group" aria-label="Language">
+          <button data-lang="en">EN</button><button data-lang="es">ES</button>
+        </div>
+        <div class="toggle" role="group" aria-label="Theme">
+          <button data-theme="light">Light</button><button data-theme="dark">Dark</button>
+        </div>
+      </div>
+    </header>
+
+    <div id="message" class="message" hidden></div>
+
+    <main class="app">
+      <section class="hero">
+        <div>
+          <div class="eyebrow" data-text="rightNow">Right now in</div>
+          <h1 id="place-name"></h1>
+        </div>
+        <!-- showWeatherIcon: the icon for the weather now, with the temperature -->
+        <span id="now" class="now"></span>
+      </section>
+
+      <div class="grid">
+        <div id="current" class="w-current"></div>
+        <div class="stack">
+          <div id="nowcast"></div>
+          <div id="air"></div>
+        </div>
+        <div id="forecast" class="w-wide"></div>
+        <div id="hourly" class="w-wide"></div>
+        <div id="text"></div>
+        <section class="card custom">
+          <div class="eyebrow" data-text="ownDesign">Your own design, from the data</div>
+          <p class="hint">
+            <code>getForecast()</code> returns the same forecast as typed data, and
+            <code>weatherIconSvg()</code> draws MyRadar's icons. This strip is plain HTML and CSS.
+          </p>
+          <div id="strip" class="strip"></div>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
